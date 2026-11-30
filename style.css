@@ -1,0 +1,35 @@
+/* 認知機能検査 練習帳の公開ページ。アプリと同じ濃紺と、大きめの文字。 */
+:root {
+  --navy: #172554;
+  --paper: #ffffff;
+  --tint: #eff6ff;
+  --ink: #0f172a;
+  --muted: #334155;
+  --line: #cbd5e1;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
+  font-size: 18px;
+  line-height: 1.85;
+}
+header { background: var(--navy); color: #fff; padding: 28px 20px 24px; }
+header > * { max-width: 720px; margin-left: auto; margin-right: auto; }
+.app-name { margin-top: 0; margin-bottom: 12px; font-weight: 700; }
+.app-name a { color: #fff; text-decoration: none; }
+.app-name img { width: 48px; height: 48px; border-radius: 11px; vertical-align: middle; margin-right: 10px; }
+h1 { font-size: 30px; line-height: 1.35; margin: 0; }
+main { max-width: 720px; margin: 0 auto; padding: 8px 20px 48px; }
+a { color: var(--navy); text-underline-offset: 3px; }
+h2 { font-size: 22px; margin: 32px 0 8px; }
+h3 { font-size: 19px; margin: 20px 0 4px; }
+section { border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.lead { font-weight: 700; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; }
+dt { color: var(--muted); }
+dd { margin: 0; }
+footer { max-width: 720px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 16px; }
