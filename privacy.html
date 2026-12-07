@@ -1,86 +1,107 @@
 <!doctype html>
 <html lang="ja">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
     <title>プライバシーポリシー | 認知機能検査 練習帳</title>
-    <link rel="icon" href="icon.png" />
+    <link href="icon.png" rel="icon"/>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="dads/dads-tokens.css" />
+    <link rel="stylesheet" href="dads/dads-global.css" />
+    <link rel="stylesheet" href="dads/heading.css" />
+    <link rel="stylesheet" href="dads/list.css" />
+    <link rel="stylesheet" href="dads/page.css" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <p class="app-name"><a href="./"><img src="icon.png" alt="" />認知機能検査 練習帳</a></p>
-      <h1>プライバシーポリシー</h1>
+    <header class="x-header">
+      <div class="x-container x-header__inner">
+        <a class="x-header__name" href="./"><img class="x-header__icon" src="icon.png" alt="" />認知機能検査 練習帳</a>
+        <nav aria-label="ページ">
+          <ul class="x-header__nav">
+          <li><a href="support.html">サポート</a></li>
+          <li><a href="privacy.html" aria-current="page">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
-      <section>
-        <p>このページは、iPhone アプリ「認知機能検査 練習帳」（以下「本アプリ」）での情報の扱いを説明します。</p>
-        <p class="lead">本アプリは広告を表示するため、Google の広告サービス（AdMob）が端末の情報を集めます。運営者が利用者の情報を集めたり、運営者のサーバーに送ったりすることはありません。練習で答えた内容や点数を運営者が受け取ることもありません。</p>
-      </section>
+      <div class="x-container x-prose x-section x-stack" data-gap="40">
+        <div class="dads-heading" data-size="36" data-rule="4"><h1 class="dads-heading__heading">プライバシーポリシー</h1></div>
 
-      <section>
-        <h2>1. マイクと音声認識</h2>
-        <p>「声で」答えるときだけ、マイクと音声認識を使います。声は iPhone の中だけで文字に変え、採点に使います。音声も、変えた文字も、端末の外には送りません。この仕組みに対応していない iPhone では、声で答える機能は使えません。</p>
-      </section>
+        <section class="x-stack" data-gap="24">
+          <p>このページは、iPhone アプリ「認知機能検査 練習帳」（以下「本アプリ」）での情報の扱いを説明します。</p>
+          <p class="x-summary">本アプリは広告を表示するため、Google の広告サービス（AdMob）が端末の情報を集めます。運営者が利用者の情報を集めたり、運営者のサーバーに送ったりすることはありません。練習で答えた内容や点数を運営者が受け取ることもありません。</p>
+        </section>
 
-      <section>
-        <h2>2. 端末の中に保存する情報</h2>
-        <p>次の情報は、本アプリの機能のために利用者の端末の中だけに保存します。運営者には送りません。</p>
-        <ul>
-          <li>練習の結果（日時、パターン、点数、思い出せなかった絵）</li>
-          <li>設定（文字の大きさ、音声の案内のあり・なし）</li>
-          <li>App 内課金で購入したかどうか</li>
-        </ul>
-        <p>本アプリを削除すると、これらの情報も端末から消えます。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">1. マイクと音声認識</h2></div>
+          <p>「声で」答えるときだけ、マイクと音声認識を使います。声は iPhone の中だけで文字に変え、採点に使います。音声も、変えた文字も、端末の外には送りません。この仕組みに対応していない iPhone では、声で答える機能は使えません。</p>
+        </section>
 
-      <section>
-        <h2>3. 広告</h2>
-        <p>本アプリは、App 内課金で購入していない方に、Google AdMob のバナー広告をホームと結果の画面に表示します。練習の最中には表示しません。AdMob は、広告の配信・効果の測定・不正の防止のために、次の情報を集めます。</p>
-        <ul>
-          <li>IP アドレスから推定したおおよその地域</li>
-          <li>広告の表示やタップの記録、アプリの動作に関する情報</li>
-          <li>端末やアプリを見分けるための識別子（広告識別子 IDFA は使いません。本アプリはトラッキングの許可を求めません）</li>
-        </ul>
-        <p>集めた情報の扱いは <a href="https://policies.google.com/privacy?hl=ja">Google のプライバシーポリシー</a> に従います。広告は利用者の興味に合わせたものにはなりません。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">2. 端末の中に保存する情報</h2></div>
+          <p>次の情報は、本アプリの機能のために利用者の端末の中だけに保存します。運営者には送りません。</p>
+          <ul class="dads-list" data-spacing="4">
+            <li>練習の結果（日時、パターン、点数、思い出せなかった絵）</li>
+            <li>設定（文字の大きさ、音声の案内のあり・なし）</li>
+            <li>App 内課金で購入したかどうか</li>
+          </ul>
+          <p>本アプリを削除すると、これらの情報も端末から消えます。</p>
+        </section>
 
-      <section>
-        <h2>4. App 内課金</h2>
-        <p>購入は Apple が処理します。運営者は利用者の名前や支払いの情報を受け取りません。購入したかどうかは、端末の中と Apple の購入の記録だけで確かめます。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">3. 広告</h2></div>
+          <p>本アプリは、App 内課金で購入していない方に、Google AdMob のバナー広告をホームと結果の画面に表示します。練習の最中には表示しません。AdMob は、広告の配信・効果の測定・不正の防止のために、次の情報を集めます。</p>
+          <ul class="dads-list" data-spacing="4">
+            <li>IP アドレスから推定したおおよその地域</li>
+            <li>広告の表示やタップの記録、アプリの動作に関する情報</li>
+            <li>端末やアプリを見分けるための識別子（広告識別子 IDFA は使いません。本アプリはトラッキングの許可を求めません）</li>
+          </ul>
+          <p>集めた情報の扱いは <a href="https://policies.google.com/privacy?hl=ja">Google のプライバシーポリシー</a> に従います。広告は利用者の興味に合わせたものにはなりません。</p>
+        </section>
 
-      <section>
-        <h2>5. 共有</h2>
-        <p>結果の画面で「結果を家族に送る」を押すと、点数を書いた文と画像を、利用者が選んだアプリ（メッセージ、LINE など）に渡します。渡した後の扱いは、そのアプリの方針に従います。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">4. App 内課金</h2></div>
+          <p>購入は Apple が処理します。運営者は利用者の名前や支払いの情報を受け取りません。購入したかどうかは、端末の中と Apple の購入の記録だけで確かめます。</p>
+        </section>
 
-      <section>
-        <h2>6. 使っていないもの</h2>
-        <ul>
-          <li>アカウントの登録・ログイン</li>
-          <li>アクセス解析のためのツール</li>
-          <li>位置情報（GPS）・連絡先・写真へのアクセス</li>
-        </ul>
-        <p>なお、利用者が iOS の設定で診断データの共有を許可している場合、クラッシュ時の情報などが Apple から開発者に提供されることがあります。この情報には利用者を特定できる情報は含まれません。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">5. 共有</h2></div>
+          <p>結果の画面で「結果を家族に送る」を押すと、点数を書いた文と画像を、利用者が選んだアプリ（メッセージ、LINE など）に渡します。渡した後の扱いは、そのアプリの方針に従います。</p>
+        </section>
 
-      <section>
-        <h2>7. このポリシーの変更</h2>
-        <p>機能の追加などでこのポリシーを変えるときは、このページを更新します。</p>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">6. 使っていないもの</h2></div>
+          <ul class="dads-list" data-spacing="4">
+            <li>アカウントの登録・ログイン</li>
+            <li>アクセス解析のためのツール</li>
+            <li>位置情報（GPS）・連絡先・写真へのアクセス</li>
+          </ul>
+          <p>なお、利用者が iOS の設定で診断データの共有を許可している場合、クラッシュ時の情報などが Apple から開発者に提供されることがあります。この情報には利用者を特定できる情報は含まれません。</p>
+        </section>
 
-      <section>
-        <h2>8. お問い合わせ</h2>
-        <p>このポリシーについてのお問い合わせは、<a href="support.html">サポート</a>の連絡先までお願いします。</p>
-        <dl>
-          <dt>運営者</dt><dd>YamaC</dd>
-          <dt>制定日</dt><dd>2026年12月1日</dd>
-        </dl>
-      </section>
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">7. このポリシーの変更</h2></div>
+          <p>機能の追加などでこのポリシーを変えるときは、このページを更新します。</p>
+        </section>
+
+        <section class="x-stack" data-gap="16">
+          <div class="dads-heading" data-size="24" data-chip><h2 class="dads-heading__heading">8. お問い合わせ</h2></div>
+          <p>このポリシーについてのお問い合わせは、<a href="support.html">サポート</a>の連絡先までお願いします。</p>
+          <dl class="x-facts">
+            <div><dt>運営者</dt><dd>YamaC</dd></div>
+            <div><dt>制定日</dt><dd>2026年12月1日</dd></div>
+          </dl>
+        </section>
+      </div>
     </main>
-    <footer>
-      <p>© YamaC</p>
+    <footer class="x-footer">
+      <div class="x-container x-stack" data-gap="8">
+        <p>© YamaC</p>
+      </div>
     </footer>
   </body>
 </html>

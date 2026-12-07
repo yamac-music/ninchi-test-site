@@ -1,35 +1,167 @@
-/* 認知機能検査 練習帳の公開ページ。アプリと同じ濃紺と、大きめの文字。 */
+/*
+ * 公開ページ共通のスタイル。DADS（dads/ フォルダ）のトークンとページの骨組みの上に、
+ * アプリのページに要る部分だけを足す。公式のクラスと区別するため x- で始める。
+ */
+
+/* キーカラー。アプリごとに色相だけ差し替える（平成あの頃カメラは既定の青） */
 :root {
-  --navy: #172554;
-  --paper: #ffffff;
-  --tint: #eff6ff;
-  --ink: #0f172a;
-  --muted: #334155;
-  --line: #cbd5e1;
   color-scheme: light;
 }
-* { box-sizing: border-box; }
-html, body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif;
-  font-size: 18px;
-  line-height: 1.85;
+
+main {
+  display: block;
 }
-header { background: var(--navy); color: #fff; padding: 28px 20px 24px; }
-header > * { max-width: 720px; margin-left: auto; margin-right: auto; }
-.app-name { margin-top: 0; margin-bottom: 12px; font-weight: 700; }
-.app-name a { color: #fff; text-decoration: none; }
-.app-name img { width: 48px; height: 48px; border-radius: 11px; vertical-align: middle; margin-right: 10px; }
-h1 { font-size: 30px; line-height: 1.35; margin: 0; }
-main { max-width: 720px; margin: 0 auto; padding: 8px 20px 48px; }
-a { color: var(--navy); text-underline-offset: 3px; }
-h2 { font-size: 22px; margin: 32px 0 8px; }
-h3 { font-size: 19px; margin: 20px 0 4px; }
-section { border-bottom: 1px solid var(--line); padding-bottom: 8px; }
-.lead { font-weight: 700; }
-dl { display: grid; grid-template-columns: max-content 1fr; gap: 4px 16px; }
-dt { color: var(--muted); }
-dd { margin: 0; }
-footer { max-width: 720px; margin: 0 auto; padding: 0 20px 40px; color: var(--muted); font-size: 16px; }
+
+/* ヘッダー：アイコンとアプリ名、右にページの切り替え */
+.x-header__name {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 2.75rem;
+}
+
+.x-header__icon {
+  flex: none;
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 1px solid var(--color-neutral-solid-gray-200);
+  border-radius: 0.5rem;
+}
+
+/* 冒頭 */
+.x-hero {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.x-hero__icon {
+  width: 6rem;
+  height: 6rem;
+  border: 1px solid var(--color-neutral-solid-gray-200);
+  border-radius: 1.5rem;
+}
+
+@media (min-width: 48rem) {
+  .x-hero {
+    grid-template-columns: max-content 1fr;
+    gap: 2.5rem;
+  }
+
+  .x-hero__icon {
+    width: 8rem;
+    height: 8rem;
+    border-radius: 1.75rem;
+  }
+}
+
+/* 特長のパネル */
+.x-features {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* 項目と説明の組：線で区切った 2 列 */
+.x-facts {
+  margin: 0;
+  border-top: 1px solid var(--color-neutral-solid-gray-420);
+}
+
+.x-facts > div {
+  display: grid;
+  gap: 0.5rem;
+  padding-block: 1rem;
+  border-bottom: 1px solid var(--color-neutral-solid-gray-420);
+}
+
+.x-facts dt {
+  color: var(--color-neutral-solid-gray-900);
+  font-weight: 700;
+}
+
+.x-facts dd {
+  margin: 0;
+}
+
+@media (min-width: 48rem) {
+  .x-facts > div {
+    grid-template-columns: 10rem 1fr;
+    gap: 1.5rem;
+  }
+}
+
+/* よくある質問：質問ごとに線で区切る */
+.x-faq {
+  border-top: 1px solid var(--color-neutral-solid-gray-420);
+}
+
+.x-faq > div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-block: 1.5rem;
+  border-bottom: 1px solid var(--color-neutral-solid-gray-420);
+}
+
+.x-faq h3 {
+  margin: 0;
+  color: var(--color-neutral-solid-gray-900);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+/* 見出しの余白をそろえる */
+.dads-heading__heading {
+  margin: 0;
+}
+
+/* 箇条書きの上下の余白を x-stack に任せる */
+.x-stack > .dads-list,
+.x-stack > ul {
+  margin: 0;
+}
+
+/* ページの要点。キーカラーの薄い地に置く */
+.x-summary {
+  border-left: 0.5rem solid var(--color-key-900);
+  border-radius: 0.5rem;
+  background-color: var(--color-key-50);
+  padding: 1.5rem;
+  color: var(--color-neutral-solid-gray-900);
+  font-weight: 700;
+}
+
+/* 連絡先のメールアドレス */
+.x-mail {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+/* 768px 未満は 1 列。12 列のままだと溝の合計が画面幅を超える */
+@media (max-width: 47.99rem) {
+  .x-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+}
+
+/* 冒頭の見出しは <wbr> の位置だけで折り返し、言葉の途中で切らない */
+.x-hero__title {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+/* ページの見出しは、スマホでは 32px に下げて「ー」だけが次の行に落ちないようにする */
+@media (max-width: 47.99rem) {
+  .dads-heading[data-size="36"] {
+    font-size: 2rem;
+    line-height: 1.5;
+  }
+}
+
+/* メールアドレスは途中で折り返さない */
+.x-mail a {
+  white-space: nowrap;
+}
