@@ -165,3 +165,217 @@ main {
 .x-mail a {
   white-space: nowrap;
 }
+
+/* ---- 検査ガイド（読み物のページ） ---- */
+
+/* 現在位置 */
+.x-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.x-breadcrumb li + li::before {
+  content: "/";
+  margin-right: 0.5rem;
+  color: var(--color-neutral-solid-gray-600);
+}
+
+/* 記事の見出しの後半は一段小さくして次の行に置く */
+.x-article__sub {
+  display: block;
+  margin-top: 0.5rem;
+  color: var(--color-neutral-solid-gray-800);
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+/* 要点を箇条書きで置くとき */
+.x-summary--list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 0;
+  padding-left: 2.75rem;
+}
+
+/* 表。狭い画面では横に送る */
+.x-table-wrap {
+  overflow-x: auto;
+}
+
+.x-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-top: 1px solid var(--color-neutral-solid-gray-420);
+}
+
+.x-table th,
+.x-table td {
+  border-bottom: 1px solid var(--color-neutral-solid-gray-420);
+  padding: 0.75rem 1rem 0.75rem 0;
+  text-align: left;
+  vertical-align: top;
+}
+
+.x-table th {
+  color: var(--color-neutral-solid-gray-900);
+  font-weight: 700;
+}
+
+.x-table thead th {
+  border-bottom-width: 2px;
+  border-bottom-color: var(--color-neutral-solid-gray-800);
+  white-space: nowrap;
+}
+
+/* イラストの一覧：1 回に見せる 4 枚ごとに太い線で区切る */
+.x-table--patterns {
+  min-width: 34rem;
+}
+
+.x-table--patterns tbody + tbody tr:first-child > * {
+  border-top: 2px solid var(--color-neutral-solid-gray-800);
+}
+
+.x-table--patterns tbody th {
+  white-space: nowrap;
+}
+
+/* 計算式 */
+.x-formula {
+  border-radius: 0.5rem;
+  background-color: var(--color-neutral-solid-gray-50);
+  padding: 1.5rem;
+  color: var(--color-neutral-solid-gray-900);
+  font-weight: 700;
+  font-size: 1.375rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+/* アプリへの案内 */
+.x-cta {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  border-radius: 0.75rem;
+  background-color: var(--color-key-50);
+  padding: 1.5rem;
+}
+
+.x-cta__shot {
+  justify-self: center;
+  width: 11rem;
+  height: auto;
+  border: 1px solid var(--color-neutral-solid-gray-420);
+  border-radius: 1.25rem;
+}
+
+.x-cta__title {
+  color: var(--color-neutral-solid-gray-900);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.5;
+}
+
+@media (min-width: 48rem) {
+  .x-cta {
+    grid-template-columns: max-content 1fr;
+    gap: 2.5rem;
+    padding: 2.5rem;
+  }
+}
+
+/* ボタン（塗り）。DADS のボタンの大きさ lg に合わせる */
+.x-button,
+.x-button:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 8.5rem;
+  min-height: 3.5rem;
+  border-radius: 0.5rem;
+  background-color: var(--color-key-900);
+  padding: 0.75rem 1.5rem;
+  color: var(--color-neutral-white);
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+}
+
+.x-button:hover {
+  background-color: var(--color-key-1000);
+  color: var(--color-neutral-white);
+  text-decoration: underline;
+}
+
+.x-button:focus-visible {
+  outline: 0.25rem solid var(--color-neutral-black);
+  outline-offset: 0.125rem;
+  box-shadow: 0 0 0 0.125rem var(--color-primitive-yellow-300);
+}
+
+/* 記事への入口（カード） */
+.x-cards {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 48rem) {
+  .x-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+  }
+}
+
+.x-card,
+.x-card:visited {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+  border: 1px solid var(--color-neutral-solid-gray-420);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  color: var(--color-neutral-solid-gray-800);
+  text-decoration: none;
+}
+
+.x-card:hover {
+  border-color: var(--color-key-900);
+  background-color: var(--color-key-50);
+}
+
+.x-card__title {
+  color: var(--color-key-900);
+  font-weight: 700;
+  font-size: 1.25rem;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+/* 記事どうしのリンク：線で区切った縦の並び */
+.x-links {
+  margin: 0;
+  border-top: 1px solid var(--color-neutral-solid-gray-420);
+  padding: 0;
+  list-style: none;
+}
+
+.x-links li {
+  border-bottom: 1px solid var(--color-neutral-solid-gray-420);
+}
+
+.x-links a {
+  display: block;
+  padding-block: 1rem;
+  font-weight: 700;
+}
