@@ -379,3 +379,11 @@ main {
   padding-block: 1rem;
   font-weight: 700;
 }
+
+/* 記事の日付と書き手 */
+.x-byline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  color: var(--color-neutral-solid-gray-600);
+}
